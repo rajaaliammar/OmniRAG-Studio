@@ -85,7 +85,7 @@ Optional chat generation uses OpenAI (`LLM_MODEL=gpt-4o-mini`). If `OPENAI_API_K
 
 Never commit `.env`. Keep real keys out of git.
 
-### Run FastAPI
+### Run FastAPI                  
 
 ```bash
 python -m backend.main
